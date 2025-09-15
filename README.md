@@ -75,6 +75,12 @@ Set the following enviroment variables:
 export KONNECT_REGION=eu|us
 export KONNECT_TOKEN=[YOUR KONNECT PAT OR SAT]
 ```
+If you'd like to use the same Konnect org as se-tools you can run for example
+``` bash
+export KONNECT_REGION=eu
+export KONNECT_TOKEN=$(yq '.konnect.api_token'  ~/.demo-env/konnect-demo-settings.yaml) 
+```
+
 
 #### Run Setup Script
 
