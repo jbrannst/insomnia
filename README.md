@@ -737,6 +737,10 @@ jobs:
     - name: Checkout
       uses: actions/checkout@v4
 
+    - name: Lint OpenAPI Spec
+      run: |
+        inso lint spec -w my_design_document.yaml $(yq '.spec.meta.id' $(echo -n my_design_document.yaml)) --ci
+
     - name: Run Tests
       id: run-tests
       run: |
