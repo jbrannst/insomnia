@@ -128,7 +128,9 @@ components:
       flows: 
         clientCredentials: 
           tokenUrl: http://localhost:8080/realms/insomnia-demo/protocol/openid-connect/token
-          scopes: {}
+          scopes:
+            read:employees: Read employees
+            write:employees: Create and delete employees
           
   schemas:
   
